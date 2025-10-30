@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradiciones Mexicanas - Día de Muertos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: rgb(0, 0, 0);
+            color: white;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: black;
+            padding: 25px;
+            border-bottom: 3px solid #ff6f00;
+        }
+
+        header h1 {
+            color: #ff6f00;
+            font-size: 2.5em;
+            margin: 0;
+        }
+
+        header h2 {
+            color: #ff3d3d;
+            margin-top: 10px;
+            font-size: 1.3em;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            padding: 12px;
+            border-bottom: 2px solid #ff6f00;
+        }
+
+        nav a {
+            color: #ff6f00;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff3d3d;
+            text-decoration: underline;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 40px auto;
+            gap: 30px;
+            max-width: 1100px;
+        }
+
+        .cuadro {
+            background-color: #1a1a1a;
+            border: 3px solid #ff6f00;
+            border-radius: 10px;
+            padding: 25px;
+            width: 480px;
+            box-shadow: 0 0 15px #ff3d3d;
+        }
+
+        h3 {
+            color: #ff6f00;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 2px solid #ff3d3d;
+        }
+
+        p {
+            font-size: 1em;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        footer {
+            background-color: #ff3d3d;
+            color: white;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
+
+        .boton-volver {
+            display: inline-block;
+            margin-top: 15px;
+            background-color: #ff6f00;
+            color: black;
+            padding: 8px 12px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .boton-volver:hover {
+            background-color: #ff3d3d;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tradiciones Mexicanas</h1>
+        <h2>Día de Muertos y La Catrina</h2>
+    </header>
+
+    <nav>
+        <a href="#diademuertos">Día de Muertos</a>
+        <a href="#catrina">La Catrina</a>
+        <a href="#lugares">Lugares Turísticos</a>
+    </nav>
+
+    <div id="diademuertos" class="contenedor">
+        <div class="cuadro">
+            <h3>💀 Día de Muertos</h3>
+            <img src="xd.jpg" alt="Ofrenda de Día de Muertos">
+            <p>
+                El <strong>Día de Muertos</strong> se celebra el <strong>1 y 2 de noviembre</strong> en todo México para honrar y recordar a los seres queridos que han fallecido.
+                Las familias preparan <strong>ofrendas</strong> con flores de cempasúchil, velas, calaveritas, pan de muerto y fotografías de sus difuntos.
+            </p>
+            <p>
+                Esta tradición mezcla creencias indígenas y católicas, representando la unión entre la vida y la muerte, con alegría y respeto.
+            </p>
+        </div>
+    </div>
+
+    <div id="catrina" class="contenedor">
+        <div class="cuadro">
+            <h3>🎩 La Catrina</h3>
+            <img src="ca.jpg" alt="La Catrina">
+            <p>
+                <strong>La Catrina</strong> fue creada por el artista mexicano <strong>José Guadalupe Posada</strong> a principios del siglo XX. 
+                Originalmente llamada <em>“La Calavera Garbancera”</em>, era una crítica hacia las personas que negaban sus raíces indígenas.
+            </p>
+            <p>
+                El pintor <strong>Diego Rivera</strong> la popularizó al vestirla con elegancia en su mural 
+                <em>“Sueño de una tarde dominical en la Alameda Central”</em>. Hoy en día, es uno de los símbolos más reconocidos del Día de Muertos.
+            </p>
+        </div>
+    </div>
+
+    <div id="lugares" class="contenedor">
+        <div class="cuadro">
+            <h3>🏵️ Lugares Turísticos Tradicionales</h3>
+            <img src="ja.jpg" alt="Janitzio, Michoacán">
+            <p>
+                Uno de los lugares más emblemáticos para vivir el <strong>Día de Muertos</strong> es <strong>Janitzio</strong>, una isla del lago de Pátzcuaro en Michoacán.
+                Las familias purépechas decoran los panteones con velas y flores, creando una atmósfera única.
+            </p>
+            <p><strong>Costo aproximado de entrada:</strong> $50 MXN (acceso en lancha desde Pátzcuaro)</p>
+            <p>
+                Más información en:  
+                <a href="https://michoacan.travel/dia-de-muertos-en-janitzio/" target="_blank" style="color:#ff6f00;">Sitio oficial de Michoacán</a>
+            </p>
+        </div>
+
+        <div class="cuadro">
+            <h3>🕯️ Mixquic, Ciudad de México</h3>
+            <img src="san.jpg" alt="Mixquic, CDMX">
+            <p>
+                En <strong>San Andrés Mixquic</strong>, al sur de la Ciudad de México, se realiza una de las celebraciones más tradicionales del país.
+                Las calles se iluminan con velas durante la <em>“Alumbrada”</em> y los altares llenan las casas y plazas.
+            </p>
+            <p><strong>Costo de entrada:</strong> Gratuito</p>
+            <p>
+                Consulta la agenda en:  
+                <a href="https://cdmxtravel.com/es/lugares/san-andres-mixquic.html" target="_blank" style="color:#ff6f00;">CDMX Travel</a>
+            </p>
+        </div>
+
+        <div class="cuadro">
+            <h3>🪔 Huaquechula, Puebla</h3>
+            <img src="hua.jpg" alt="Altares en Huaquechula, Puebla">
+            <p>
+                Huaquechula es famosa por sus <strong>altares monumentales</strong> dedicados a los difuntos recientes.
+                Estas ofrendas se consideran verdaderas obras de arte y pueden medir más de tres metros de altura.
+            </p>
+            <p><strong>Costo de entrada:</strong> Gratuito</p>
+            <p>
+                Descubre más en:  
+                <a href="https://www.visitpuebla.mx/" target="_blank" style="color:#ff6f00;">Visit Puebla</a>
+            </p>
+        </div>
+    </div>
+
+    <a href="#top" class="boton-volver">⬆️ Volver al inicio</a>
+
+</body>
+</html>
